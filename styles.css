@@ -239,6 +239,18 @@ button:focus-visible {
   color: var(--muted);
 }
 
+.about-copy {
+  max-width: 42rem;
+}
+
+.about-copy p {
+  margin: 0 0 1.15rem;
+}
+
+.about-copy p:last-child {
+  margin-bottom: 0;
+}
+
 /* Expertise */
 
 .cards {
